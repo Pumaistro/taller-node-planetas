@@ -1,0 +1,12 @@
+{
+  "name": "exploracion-planetaria",
+  "version": "1.0.0",
+  "description": "Bitácora de planetas con motor de cálculo gravitacional",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
